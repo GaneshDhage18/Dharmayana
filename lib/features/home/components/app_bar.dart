@@ -8,12 +8,18 @@ class TopAppBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: EdgeInsets.only(left: 16, right: 16, top: 62, bottom: 16),
+      height: 140.h,
+      padding: EdgeInsets.only(
+        left: 16.w,
+        right: 16.w,
+        top: 62.h,
+        bottom: 20.h,
+      ),
       decoration: BoxDecoration(
         gradient: AppColors.primaryVerticalGradient,
         borderRadius: BorderRadius.only(
-          bottomRight: Radius.circular(16.r),
           bottomLeft: Radius.circular(16.r),
+          bottomRight: Radius.circular(16.r),
         ),
       ),
       child: Row(
@@ -25,51 +31,59 @@ class TopAppBar extends StatelessWidget {
                 "🌷Dharmāyana",
                 style: TextStyle(
                   color: Colors.white,
-                  fontSize: 18,
+                  fontSize: 18.sp,
                   fontWeight: FontWeight.w600,
                 ),
               ),
               Padding(
-                padding: EdgeInsets.only(left: 28),
+                padding: EdgeInsets.only(left: 28.w),
                 child: Row(
                   children: [
                     Text(
                       "Lucknow",
                       style: TextStyle(
                         color: Colors.white,
-                        fontSize: 14,
+                        fontSize: 12.sp,
                         fontWeight: FontWeight.w600,
                       ),
                     ),
-                    Icon(Icons.arrow_drop_down, color: AppColors.bg),
+                    Icon(
+                      Icons.arrow_drop_down,
+                      color: AppColors.bg,
+                      size: 20.sp,
+                    ),
                   ],
                 ),
               ),
             ],
           ),
+
           const Spacer(),
+
           Container(
-            height: 30,
-            width: 30,
+            height: 30.w,
+            width: 30.w,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
-              color: Colors.white.withOpacity(0.2), // subtle, not ugly
+              color: Colors.white.withOpacity(0.2),
             ),
-            child: const Icon(Icons.settings, color: Colors.white, size: 20),
+            child: Icon(Icons.settings, color: Colors.white, size: 20.sp),
           ),
 
-          const SizedBox(width: 12),
+          SizedBox(width: 12.w),
+
           Container(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+            padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 6.h),
             decoration: BoxDecoration(
               color: Colors.white,
               borderRadius: BorderRadius.circular(12.r),
             ),
-            child: const Text(
+            child: Text(
               "LOGIN",
               style: TextStyle(
                 fontWeight: FontWeight.bold,
                 color: AppColors.orange,
+                fontSize: 12.sp,
               ),
             ),
           ),
